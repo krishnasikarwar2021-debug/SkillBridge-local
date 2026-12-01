@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge Local</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            padding: 15px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            color: #183153;
+            font-size: 23px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #26936b;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: #183153;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #26936b;
+        }
+
+        section {
+            width: 86%;
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 35px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        h1, h2, h3 {
+            color: #183153;
+            line-height: 1.3;
+        }
+
+        .home {
+            background-color: #eaf3f5;
+            padding: 75px 60px;
+        }
+
+        .home h1 {
+            font-size: 38px;
+            max-width: 600px;
+        }
+
+        .home p {
+            max-width: 650px;
+            color: #526477;
+            font-size: 17px;
+        }
+
+        .main-button {
+            display: inline-block;
+            background-color: #26936b;
+            color: white;
+            padding: 11px 20px;
+            margin-top: 12px;
+            border-radius: 6px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .main-button:hover {
+            background-color: #1d7655;
+        }
+
+        .hub-container, .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+            width: 86%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .hub-container section {
+            flex: 1;
+            min-width: 260px;
+            margin: 0;
+        }
+
+        .card-container {
+            width: 100%;
+            margin: 22px 0 0;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 220px;
+            padding: 22px;
+            background-color: #f8fafc;
+            border: 1px solid #e4eaf0;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e5f4ed;
+            color: #20734f;
+            padding: 3px 9px;
+            border-radius: 15px;
+            font-size: 12px;
+        }
+
+        .about-text {
+            max-width: 800px;
+            color: #526477;
+        }
+
+        .form-container {
+            max-width: 650px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 5px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd5df;
+            border-radius: 6px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        footer {
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 45px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                justify-content: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            section {
+                width: 92%;
+                padding: 25px;
+            }
+
+            .home {
+                padding: 45px 28px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+
+            .hub-container, .card-container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <header>
+        <a href="#home" class="logo">SkillBridge <span>Local</span></a>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#student">Student Hub</a></li>
+                <li><a href="#business">Business Hub</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home section -->
+    <section class="home" id="home">
+        <h1>A Bridge That Connects Needs.</h1>
+        <p>
+            Whether you are a student looking to develop new skills or a local
+            business wanting to grow, SkillBridge Local helps bring both together.
+            Explore student projects, discover local businesses and find opportunities
+            to learn through practical work.
+        </p>
+        <a href="#student" class="main-button">Explore SkillBridge</a>
+    </section>
+
+    <!-- Student and Business hubs -->
+    <div class="hub-container">
+
+        <section id="student">
+            <h2>Student Hub</h2>
+            <p>
+                A space where students can explore digital skills, develop practical
+                knowledge and showcase the work they have created.
+            </p>
+
+            <h3>Skills to Explore</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Graphic Designing</li>
+                <li>Digital Marketing</li>
+            </ul>
+
+            <p><strong>Our goal:</strong> Help students turn what they learn into practical projects.</p>
+            <a href="#project" class="main-button">View Projects</a>
+        </section>
+
+        <section id="business">
+            <h2>Business Hub</h2>
+            <p>
+                A place for local businesses to introduce their products and services,
+                share useful information and improve their online visibility.
+            </p>
+
+            <h3>What Businesses Can Do</h3>
+            <ul>
+                <li>Showcase Products and Services</li>
+                <li>Share Business Information</li>
+                <li>Connect with Students</li>
+            </ul>
+
+            <p><strong>Our goal:</strong> Make it easier for people to discover local businesses.</p>
+            <a href="#business-list" class="main-button">Explore Businesses</a>
+        </section>
+
+    </div>
+
+    <!-- Sample local businesses -->
+    <section id="business-list">
+        <h2>Local Business Showcase</h2>
+        <p>Here are sample business listings showing how local businesses could appear on the platform.</p>
+
+        <div class="card-container">
+            <div class="card">
+                <span class="tag">Food</span>
+                <h3>Fresh Bites Cafe</h3>
+                <p>A sample cafe offering snacks, beverages and quick meals.</p>
+                <p><strong>Popular items:</strong> Sandwiches, coffee and fresh juice.</p>
+                <p><strong>Hours:</strong> 9:00 AM – 9:00 PM</p>
+                <p><strong>Contact:</strong> example@email.com</p>
+            </div>
+
+            <div class="card">
+                <span class="tag">Retail</span>
+                <h3>City Stationery Store</h3>
+                <p>A sample shop for students and people looking for everyday stationery.</p>
+                <p><strong>Products:</strong> Notebooks, pens and art supplies.</p>
+                <p><strong>Hours:</strong> 10:00 AM – 8:00 PM</p>
+                <p><strong>Contact:</strong> example@email.com</p>
+            </div>
+
+            <div class="card">
+                <span class="tag">Services</span>
+                <h3>Creative Print Studio</h3>
+                <p>A sample printing service for posters, invitations and documents.</p>
+                <p><strong>Services:</strong> Printing and basic design work.</p>
+                <p><strong>Hours:</strong> 10:00 AM – 7:00 PM</p>
+                <p><strong>Contact:</strong> example@email.com</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student project showcase -->
+    <section id="project">
+        <h2>Project Showcase</h2>
+        <p>
+            Students can display their work and give visitors an idea of the skills
+            they are developing. The following are sample project ideas.
+        </p>
+
+        <div class="card-container">
+            <div class="card">
+                <span class="tag">Web Development</span>
+                <h3>Small Business Website</h3>
+                <p>A simple website that helps a local shop display its products and contact details.</p>
+            </div>
+
+            <div class="card">
+                <span class="tag">Graphic Designing</span>
+                <h3>Digital Poster Design</h3>
+                <p>A collection of posters and promotional designs created for different purposes.</p>
+            </div>
+
+            <div class="card">
+                <span class="tag">Digital Marketing</span>
+                <h3>Social Media Campaign</h3>
+                <p>A sample campaign showing how a small business can promote its services online.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works">
+        <h2>How SkillBridge Local Works</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>1. Explore</h3>
+                <p>Students explore skills and businesses browse the platform.</p>
+            </div>
+            <div class="card">
+                <h3>2. Connect</h3>
+                <p>Students and local businesses can express interest in working together.</p>
+            </div>
+            <div class="card">
+                <h3>3. Create</h3>
+                <p>Students apply their skills through practical projects and showcase their work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p class="about-text">
+            SkillBridge Local is an educational website concept designed to connect
+            students with local businesses. It aims to provide students with
+            opportunities to apply their digital skills while helping small
+            businesses improve their online presence.
+        </p>
+        <p class="about-text">
+            The project focuses on skill development, practical learning and
+            supporting local businesses. This website is currently a prototype
+            created for demonstration purposes.
+        </p>
+    </section>
+
+    <!-- Contact / request help form -->
+    <section id="contact">
+        <h2>Request Help or Connect</h2>
+        <p>
+            Students or business owners can use this sample form to show how they
+            could contact the platform.
+        </p>
+
+        <div class="form-container">
+            <form id="contactForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="role">I am a</label>
+                <select id="role" required>
+                    <option value="">Select your role</option>
+                    <option>Student</option>
+                    <option>Business Owner</option>
+                    <option>Visitor</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="Write your message here..." required></textarea>
+
+                <button type="submit" class="main-button">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Feedback form -->
+    <section id="feedback">
+        <h2>Share Your Feedback</h2>
+        <p>Your feedback can help improve the SkillBridge Local website concept.</p>
+
+        <div class="form-container">
+            <form id="feedbackForm">
+                <label for="rating">How was your experience?</label>
+                <select id="rating" required>
+                    <option value="">Choose an option</option>
+                    <option>Very Good</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Needs Improvement</option>
+                </select>
+
+                <label for="comments">Your Suggestions</label>
+                <textarea id="comments" placeholder="Share your suggestions..." required></textarea>
+
+                <button type="submit" class="main-button">Send Feedback</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>SkillBridge Local</strong></p>
+        <p>A Bridge That Connects Needs.</p>
+        <p>&copy; 2026 SkillBridge Local | Student Project Prototype</p>
+    </footer>
+
+    <script>
+        // Demonstration form messages. No information is stored or sent.
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Thank you! Your sample request has been submitted for this demonstration.");
+            this.reset();
+        });
+
+        document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Thank you for sharing your feedback!");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
